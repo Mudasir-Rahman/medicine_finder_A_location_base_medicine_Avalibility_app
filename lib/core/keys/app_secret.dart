@@ -1,0 +1,21 @@
+/// Central place for app-wide constants.
+/// You can later replace these with env variables (.env) for better security.
+
+class SupabaseKeys {
+  static const String url = "https://knfcdghsjzqlzrgagbuy.supabase.co";
+  static const String anonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtuZmNkZ2hzanpxbHpyZ2FnYnV5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg5OTI1MDQsImV4cCI6MjA3NDU2ODUwNH0.3NVJdfCAtvdxABVHPZ91kxKHCoPE5UTc4TEEiJpdcWs";
+}
+
+class GeminiKeys {
+  // NOTE: For production, move to secure storage/environment variables.
+  static const String apiKey = "AIzaSyDVRPU8T0I9mcZq-zIzhhN1wl5cInS4OlQ";
+}
+
+class StripeKeys {
+  // Replace with your Stripe publishable key
+  static const String publishableKey = '';
+  // Client secrets must be created server-side. Keep empty for now.
+  static const String examplePaymentIntentClientSecret = '';
+  // Backend base URL to create PaymentIntent: e.g. https://your-server.com
+  static const String backendBaseUrl = '';
+}
